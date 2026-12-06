@@ -1,7 +1,5 @@
-// This code runs with `odin run ... -file`, so #directory is fine.
-// Also not much care for mem management, it's short-running script.
+package day01
 
-package day01_1
 
 import "core:fmt"
 import "core:os"
@@ -9,6 +7,7 @@ import "core:path/filepath"
 import "core:strings"
 import "core:slice"
 import "core:strconv"
+
 
 main :: proc() {
     path := fmt.tprintf("%v/../../data/2026/day01/input", #directory)
